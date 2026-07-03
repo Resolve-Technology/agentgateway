@@ -40,8 +40,22 @@ import {
 import { useEffect, useState } from "react";
 import { Tooltip, useDismissiblePopover } from "./Primitives";
 import { useConfigDumpMode, useGatewayConfig } from "../hooks";
-import logoDark from "../assets/agw-dark.svg";
-import logoLight from "../assets/agw-light.svg";
+
+function BrandMark(props: { size?: number }) {
+  return (
+    <svg
+      className="brand-mark"
+      width={props.size ?? 26}
+      height={props.size ?? 26}
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+    >
+      <path d="M8 0v16l-8 8V8Z" fill="#F2B96B" />
+      <path d="M8 0h16v16H8Z" fill="#E29736" />
+      <path d="M8 16h16l-8 8H0Z" fill="#9C5F1E" />
+    </svg>
+  );
+}
 
 type NavItemConfig = {
   to: string;
@@ -122,16 +136,8 @@ export function Shell() {
     <div className="app-shell">
       <aside className="sidebar">
         <Link to="/" className="brand" aria-label="agentgateway home">
-          <img
-            className="brand-logo brand-logo-light"
-            src={logoLight}
-            alt="agentgateway"
-          />
-          <img
-            className="brand-logo brand-logo-dark"
-            src={logoDark}
-            alt="agentgateway"
-          />
+          <BrandMark />
+          <span className="brand-wordmark">GATEWAY</span>
         </Link>
         <nav className="nav-list" aria-label="Primary">
           {navGroups.map((group) => (

@@ -95,34 +95,26 @@ a {
 
 .brand {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
+  align-items: center;
+  gap: 10px;
   min-height: 44px;
   padding: 0 8px 12px;
+  color: var(--text);
+  text-decoration: none;
 }
 
-.brand small {
-  margin-top: 4px;
-  margin-left: 34px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 650;
-}
-
-.brand-logo {
+.brand-mark {
   display: block;
-  width: 150px;
-  height: auto;
+  flex-shrink: 0;
 }
 
-.brand-logo-dark,
-:root[data-theme="dark"] .brand-logo-light {
-  display: none;
-}
-
-:root[data-theme="dark"] .brand-logo-dark {
-  display: block;
+.brand-wordmark {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  margin-right: -0.3em;
+  line-height: 1;
+  color: var(--text);
 }
 
 .nav-list {
