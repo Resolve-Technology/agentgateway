@@ -5,29 +5,37 @@ import {
   useRouterState,
 } from "@tanstack/react-router";
 import {
+  Activity,
+  Archive,
   BarChart3,
   Bot,
   Braces,
+  Building2,
   Cable,
   Boxes,
+  ClipboardList,
   Coins,
   FileCode2,
   Github,
   Globe,
   Home,
   KeyRound,
+  ListChecks,
   Menu,
   MessageSquarePlus,
   Network,
+  PieChart,
   Route,
   ScrollText,
   ShieldCheck,
   Shield,
+  Siren,
   Bolt,
   Moon,
   Play,
   Server,
   Sun,
+  Workflow,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Tooltip, useDismissiblePopover } from "./Primitives";
@@ -307,6 +315,28 @@ function navigationGroups(options: {
           ],
   });
   groups.push({
+    title: "Governance",
+    items: [
+      {
+        to: "/governance/registry",
+        label: "Asset Registry",
+        icon: ClipboardList,
+      },
+      { to: "/governance/assessments", label: "Assessments", icon: ListChecks },
+      { to: "/governance/monitoring", label: "Monitoring", icon: Activity },
+      { to: "/governance/incidents", label: "Incidents", icon: Siren },
+      {
+        to: "/governance/escalations",
+        label: "Escalations",
+        icon: Workflow,
+        groupStart: true,
+      },
+      { to: "/governance/evidence", label: "Evidence & Audit", icon: Archive },
+      { to: "/governance/vendors", label: "Vendors", icon: Building2 },
+      { to: "/governance/reporting", label: "Reporting", icon: PieChart },
+    ],
+  });
+  groups.push({
     title: "Tools",
     items: options.dumpMode
       ? [{ to: "/cel", label: "CEL Playground", icon: Braces }]
@@ -400,6 +430,7 @@ function eyebrowForPath(path: string) {
   if (path === "/") return "Gateway overview";
   if (path.startsWith("/mcp")) return "MCP configuration";
   if (path.startsWith("/traffic")) return "Traffic configuration";
+  if (path.startsWith("/governance")) return "AI governance";
   if (path.startsWith("/cel") || path.startsWith("/raw-config"))
     return "Policy tools";
   return "LLM configuration";

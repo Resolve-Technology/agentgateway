@@ -11,9 +11,9 @@ importers:
       '@fontsource/fira-code':
         specifier: ^5.2.7
         version: 5.2.7
-      '@fontsource/geist-sans':
-        specifier: ^5.2.5
-        version: 5.2.5
+      '@fontsource/mukta-mahee':
+        specifier: ^5.2.8
+        version: 5.2.8
       '@monaco-editor/react':
         specifier: ^4.7.0
         version: 4.7.0(monaco-editor@0.53.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
@@ -186,8 +186,8 @@ packages:
   '@fontsource/fira-code@5.2.7':
     resolution: {integrity: sha512-tnB9NNund9TwIym8/7DMJe573nlPEQb+fKUV5GL8TBYXjIhDvL0D7mgmNVNQUPhXp+R7RylQeiBdkA4EbOHPGQ==}
 
-  '@fontsource/geist-sans@5.2.5':
-    resolution: {integrity: sha512-anllOHyJbElRs9fV15TeDRqAeb1IKm4bSknPl6ZMoyPTx1BBy7logudcUwpNjmQLkzn4Q0JGQLRCUKJYoyST6A==}
+  '@fontsource/mukta-mahee@5.2.8':
+    resolution: {integrity: sha512-/mAu/3QlRz51wsRHtIHRAXcdL8hLVDVAhM52cy84BM7HsTOB7BPliUflFtQADLMGLXiWYv0GYs5AH358PXfmPg==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1126,7 +1126,7 @@ snapshots:
 
   '@fontsource/fira-code@5.2.7': {}
 
-  '@fontsource/geist-sans@5.2.5': {}
+  '@fontsource/mukta-mahee@5.2.8': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

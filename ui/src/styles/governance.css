@@ -1,0 +1,350 @@
+/* Governance prototype pages */
+
+.gov-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-md);
+}
+
+.gov-stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xxs);
+  padding: var(--space-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.gov-stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.gov-stat.ok .gov-stat-value {
+  color: var(--ok);
+}
+
+.gov-stat.warn .gov-stat-value {
+  color: color-mix(in srgb, var(--warn) 70%, var(--text));
+}
+
+.gov-stat.bad .gov-stat-value {
+  color: var(--bad);
+}
+
+.gov-stat-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.gov-stat-hint {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.gov-progress {
+  flex: 1;
+  height: 6px;
+  min-width: 80px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.gov-progress-fill {
+  height: 100%;
+}
+
+.gov-progress-fill.ok {
+  background: var(--ok);
+}
+
+.gov-progress-fill.warn {
+  background: var(--warn);
+}
+
+.gov-progress-fill.bad {
+  background: var(--bad);
+}
+
+.gov-progress-cell {
+  min-width: 140px;
+}
+
+.gov-progress-cell .gov-progress {
+  display: inline-block;
+  vertical-align: middle;
+  width: 90px;
+  margin-right: var(--space-sm);
+}
+
+.gov-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.badge.gov-tier.high,
+.badge.gov-tier.prohibited,
+.badge.gov-state.bad,
+.badge.gov-sev.sev1,
+.badge.gov-sev.sev2 {
+  background: var(--bad-bg);
+  color: var(--bad);
+  border-color: color-mix(in srgb, var(--bad) 35%, transparent);
+}
+
+.badge.gov-tier.limited,
+.badge.gov-state.warn,
+.badge.gov-sev.sev3 {
+  background: var(--warn-bg);
+  color: color-mix(in srgb, var(--warn) 60%, var(--text));
+  border-color: color-mix(in srgb, var(--warn) 45%, transparent);
+}
+
+.badge.gov-tier.minimal,
+.badge.gov-state.ok {
+  background: var(--ok-bg);
+  color: color-mix(in srgb, var(--ok) 70%, var(--text));
+  border-color: color-mix(in srgb, var(--ok) 40%, transparent);
+}
+
+.badge.gov-state.muted,
+.badge.gov-sev.sev4 {
+  color: var(--muted);
+}
+
+.gov-detail-cell {
+  max-width: 320px;
+  color: var(--muted);
+}
+
+.gov-framework-list,
+.gov-readiness-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.gov-framework,
+.gov-readiness {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.gov-framework-head,
+.gov-readiness-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.gov-framework-head small {
+  display: block;
+  color: var(--muted);
+}
+
+.gov-framework-pct {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.gov-framework-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.gov-readiness small {
+  color: var(--muted);
+}
+
+.gov-readiness p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.gov-trend-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.gov-trend {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--line);
+}
+
+.gov-trend-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.gov-trend-icon.bad {
+  background: var(--bad-bg);
+  color: var(--bad);
+}
+
+.gov-trend-icon.ok {
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+
+.gov-trend small {
+  display: block;
+  color: var(--muted);
+  margin-bottom: var(--space-xs);
+}
+
+.gov-trend p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.gov-escalation-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.gov-escalation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border: 1px solid var(--line);
+}
+
+.gov-escalation-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.gov-escalation-sla {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.gov-escalation-steps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.gov-escalation-step {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 13px;
+}
+
+.gov-escalation-step + .gov-escalation-step::before {
+  content: "→";
+  color: var(--placeholder);
+  margin-right: var(--space-sm);
+}
+
+.gov-step-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-full);
+  background: var(--surface-2);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.gov-audit-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.gov-audit-event {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.gov-audit-event:last-child {
+  border-bottom: none;
+}
+
+.gov-audit-when {
+  flex-shrink: 0;
+  width: 130px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.gov-audit-event small {
+  display: block;
+  color: var(--muted);
+}
+
+.gov-report-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(320px, 1.4fr);
+  gap: var(--space-md);
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .gov-report-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gov-health-score {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+  margin: var(--space-md) 0;
+}
+
+.gov-health-value {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--primary);
+}
+
+.gov-health-delta {
+  font-size: 13px;
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.gov-health-components {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.gov-health-component {
+  display: grid;
+  grid-template-columns: 1fr 120px 32px;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 13px;
+}

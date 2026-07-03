@@ -18,6 +18,16 @@ import {
   McpGetStartedPage,
   TrafficGetStartedPage,
 } from "./pages/GetStarted";
+import {
+  GovAssessmentsPage,
+  GovEscalationsPage,
+  GovEvidencePage,
+  GovIncidentsPage,
+  GovMonitoringPage,
+  GovRegistryPage,
+  GovReportingPage,
+  GovVendorsPage,
+} from "./pages/governance/Governance";
 import { GuardrailsPage } from "./pages/Guardrails";
 import { HomePage } from "./pages/Home";
 import { KeysPage } from "./pages/Keys";
@@ -37,6 +47,7 @@ import "@fontsource/mukta-mahee/latin-700.css";
 import "./styles/tokens.css";
 import "./styles.css";
 import "./styles/analytics.css";
+import "./styles/governance.css";
 
 const LazyRawConfigPage = React.lazy(() =>
   import("./pages/RawConfig").then((module) => ({
@@ -168,6 +179,19 @@ const trafficRoutesRoute = createRoute({
   component: TrafficRoutesPage,
 });
 
+const governanceRoutes = [
+  { path: "/governance/registry", component: GovRegistryPage },
+  { path: "/governance/assessments", component: GovAssessmentsPage },
+  { path: "/governance/monitoring", component: GovMonitoringPage },
+  { path: "/governance/incidents", component: GovIncidentsPage },
+  { path: "/governance/escalations", component: GovEscalationsPage },
+  { path: "/governance/evidence", component: GovEvidencePage },
+  { path: "/governance/vendors", component: GovVendorsPage },
+  { path: "/governance/reporting", component: GovReportingPage },
+].map(({ path, component }) =>
+  createRoute({ getParentRoute: () => rootRoute, path, component }),
+);
+
 const celRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/cel",
@@ -217,6 +241,7 @@ const router = createRouter({
     trafficGetStartedRoute,
     trafficListenersRoute,
     trafficRoutesRoute,
+    ...governanceRoutes,
     celRoute,
     rawConfigRoute,
   ]),
