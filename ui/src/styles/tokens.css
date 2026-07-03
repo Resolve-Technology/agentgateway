@@ -1,0 +1,115 @@
+/* Reform Design System tokens — see DESIGN.md */
+
+:root {
+  color-scheme: light;
+
+  /* Brand colors */
+  --reform-primary: #3da2db;
+  --reform-primary-muted: #79d3ff;
+  --reform-primary-hover: #0074a9;
+  --reform-on-primary: #ffffff;
+  --reform-fg-default: #31394d;
+  --reform-fg-muted: #748aa1;
+  --reform-fg-subtle: #b8c5d3;
+  --reform-bg-canvas: #ffffff;
+  --reform-bg-surface: #ffffff;
+  --reform-bg-muted: #e5e9f2;
+  --reform-border-default: #e5e9f2;
+  --reform-border-strong: #b8c5d3;
+  --reform-secondary-strong: #31394d;
+  --reform-danger: #f65858;
+  --reform-success: #29cb97;
+  --reform-warning: #fec400;
+  --reform-info: #4072ee;
+  --reform-grey-100: #e5e9f2;
+  --reform-grey-200: #b8c5d3;
+  --reform-grey-300: #9aabbe;
+  --reform-grey-400: #748aa1;
+  --reform-blue: #3ea3dc;
+  --reform-green: #a1c52b;
+  --reform-orange: #e29736;
+  --reform-purple: #4e358a;
+  --reform-red: #c62a28;
+
+  /* Spacing */
+  --space-xxs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 40px;
+  --space-section: 48px;
+
+  /* Shape — sharp corners except pills */
+  --radius-none: 0;
+  --radius-full: 9999px;
+
+  /* Semantic aliases used across the UI */
+  --bg: var(--reform-bg-canvas);
+  --surface: var(--reform-bg-surface);
+  --surface-2: var(--reform-bg-muted);
+  --surface-3: var(--reform-grey-200);
+  --text: var(--reform-fg-default);
+  --muted: var(--reform-fg-muted);
+  --line: var(--reform-border-default);
+  --line-strong: var(--reform-border-strong);
+  --placeholder: var(--reform-fg-subtle);
+  --primary: var(--reform-primary);
+  --primary-strong: var(--reform-primary-hover);
+  --primary-hover: var(--reform-primary-hover);
+  --on-primary: var(--reform-on-primary);
+  --accent: var(--reform-primary);
+  --accent-soft: var(--reform-primary-muted);
+  --warn: var(--reform-warning);
+  --warn-bg: color-mix(in srgb, var(--reform-warning) 14%, var(--reform-bg-canvas));
+  --info: var(--reform-info);
+  --info-bg: color-mix(in srgb, var(--reform-info) 10%, var(--reform-bg-canvas));
+  --bad: var(--reform-danger);
+  --bad-bg: color-mix(in srgb, var(--reform-danger) 10%, var(--reform-bg-canvas));
+  --ok: var(--reform-success);
+  --ok-bg: color-mix(in srgb, var(--reform-success) 12%, var(--reform-bg-canvas));
+  --danger: var(--reform-danger);
+  --success: var(--reform-success);
+
+  --shadow: 0 1px 2px rgb(49 57 77 / 0.04);
+  --shadow-popover: 0 6px 14px rgb(49 57 77 / 0.1);
+  --shadow-drawer: -8px 0 18px rgb(49 57 77 / 0.1);
+  --shadow-lg: var(--shadow-popover);
+
+  --font-sans: "Mukta Mahee", ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  --mono: "DejaVu Sans Mono", "Liberation Mono", "SFMono-Regular",
+    "Cascadia Code", "Roboto Mono", Consolas, monospace;
+  --font-mono: var(--mono);
+
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1a2230;
+  --surface: #232d3d;
+  --surface-2: #2c3849;
+  --surface-3: #3a485c;
+  --text: #e8edf3;
+  --muted: var(--reform-grey-200);
+  --line: #3a485c;
+  --line-strong: #4a5a70;
+  --placeholder: var(--reform-grey-400);
+  --primary: var(--reform-primary);
+  --primary-strong: #5cb8e8;
+  --primary-hover: #5cb8e8;
+  --accent: var(--reform-primary);
+  --accent-soft: color-mix(in srgb, var(--reform-primary) 18%, #232d3d);
+  --warn-bg: color-mix(in srgb, var(--reform-warning) 16%, #232d3d);
+  --info-bg: color-mix(in srgb, var(--reform-info) 16%, #232d3d);
+  --bad-bg: color-mix(in srgb, var(--reform-danger) 16%, #232d3d);
+  --ok-bg: color-mix(in srgb, var(--reform-success) 16%, #232d3d);
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+  --shadow-popover: 0 8px 18px rgb(0 0 0 / 0.28);
+  --shadow-drawer: -8px 0 18px rgb(0 0 0 / 0.26);
+}

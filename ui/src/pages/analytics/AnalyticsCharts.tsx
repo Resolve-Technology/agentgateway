@@ -450,23 +450,23 @@ export type AnalyticsTimelineRow = {
 } & Record<string, string | number>;
 
 const ANALYTICS_CHART_COLORS = [
-  "#2563eb",
-  "#7c3aed",
-  "#059669",
-  "#db2777",
-  "#d97706",
-  "#0891b2",
-  "#4f46e5",
-  "#65a30d",
-  "#be123c",
-  "#0f766e",
+  "#3EA3DC",
+  "#4E358A",
+  "#29CB97",
+  "#E29736",
+  "#4072ee",
+  "#A1C52B",
+  "#748AA1",
+  "#C62A28",
+  "#9AABBE",
+  "#0074a9",
 ];
 const PROVIDER_COLORS: Record<string, string> = {
-  anthropic: "#7c3aed",
-  bedrock: "#d97706",
-  custom: "#64748b",
-  google: "#059669",
-  openai: "#2563eb",
+  anthropic: "#4E358A",
+  bedrock: "#E29736",
+  custom: "#748AA1",
+  google: "#29CB97",
+  openai: "#3EA3DC",
 };
 
 export function analyticsTimelineData(

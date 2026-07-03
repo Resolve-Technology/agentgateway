@@ -30,10 +30,11 @@ import { PlaygroundPage } from "./pages/Playground";
 import { ProvidersPage } from "./pages/Providers";
 import { TrafficListenersPage } from "./pages/TrafficListeners";
 import { TrafficRoutesPage } from "./pages/TrafficRoutes";
-import "@fontsource/geist-sans/latin-400.css";
-import "@fontsource/geist-sans/latin-500.css";
-import "@fontsource/geist-sans/latin-600.css";
-import "@fontsource/geist-sans/latin-700.css";
+import "@fontsource/mukta-mahee/latin-400.css";
+import "@fontsource/mukta-mahee/latin-500.css";
+import "@fontsource/mukta-mahee/latin-600.css";
+import "@fontsource/mukta-mahee/latin-700.css";
+import "./styles/tokens.css";
 import "./styles.css";
 import "./styles/analytics.css";
 
